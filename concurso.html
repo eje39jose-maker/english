@@ -160,6 +160,9 @@ const FONDOS = ["", "#ffc9c9", "#ffe08a", "#b9f0b9", "#b8dcff", "#dccbff", "#ffc
    dentro de una partida y cada pantalla del profesor = 1). Cada partida reserva RESERVA_PLAZAS al crearse (unos 42
    alumnos por clase + margen) y las pantallas del profesor lo ven en ocupacion/. Con el plan Blaze: 200000. */
 const LIMITE_CONEXIONES = 100, RESERVA_PLAZAS = 45;
+/* PARTIDA_LARGA: una partida creada hace más de 1 hora (un concurso dura 20-30 min) se da por olvidada: cualquier pantalla
+   del profesor puede cerrarla para liberar sus plazas. Las reglas de Firebase usan el mismo número (3600000 ms). */
+const PARTIDA_LARGA = 3600e3;
 const EQUIPOS = [{ n: "Rojo", e: "🔴" }, { n: "Azul", e: "🔵" }, { n: "Verde", e: "🟢" }, { n: "Amarillo", e: "🟡" }, { n: "Morado", e: "🟣" }, { n: "Naranja", e: "🟠" }];
 /* Cada avatar tiene su movimiento (7 distintos) y empieza en un momento diferente, para que no se muevan todos a la vez.
    avatarHTML(n, clases): "quieto" lo deja sin movimiento. Respeta la opción del sistema «reducir movimiento». */
